@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 A JSON to XML converter.
 
 #### Params
-
 - **Object** `inputJSON`: The JSON object to convert.
 - **Object** `options`: Optional options object:
    - `root` {String} Optional root element name. If not provided, no root element is added.
